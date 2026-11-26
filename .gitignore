@@ -9,7 +9,7 @@ __pycache__/
 *.py[cod]
 
 # Dados e ficheiros locais
-data/
+#data/
 *.log
 
 # Configurações locais
